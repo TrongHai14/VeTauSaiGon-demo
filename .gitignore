@@ -1,0 +1,15 @@
+tai-lieu/*.docx
+*.docx
+~$*
+.claude/launch.json
+.bangiao/
+tai-lieu/hình ảnh idochinaqueen/
+khoa-bi-mat*.json
+
+# Ảnh gốc chưa nén (web dùng bản đã nén trong anh/)
+Anh bia/
+Anh tung tau/
+Set Menu và Buffet tung tau/
+
+# Mã khôi phục tài khoản GitHub: tuyệt đối không đưa lên GitHub
+github-recovery-codes*.txt
